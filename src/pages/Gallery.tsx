@@ -23,7 +23,7 @@ const items: Item[] = [
   { type: 'image', src: `${base}gallery/gallery-13.webp` },
   { type: 'image', src: `${base}gallery/gallery-14.webp` },
   { type: 'image', src: `${base}gallery/gallery-15.webp` },
-  { type: 'image', src: `${base}gallery/gallery-16.webp` },
+  { type: 'image', src: `${base}gallery/GALLERY - 16.webp` },
   { type: 'embed', html: `<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/430480790?badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Angst"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>` },
   { type: 'image', src: `${base}gallery/gallery-18.webp` },
   { type: 'image', src: `${base}gallery/gallery-19.webp` },
