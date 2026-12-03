@@ -20,7 +20,7 @@ export default function Footer() {
 
           {/* 1. Vibe-coded line at top */}
           <div className="footer-top-text h2">
-            Designed in Figma and brought it to life through vibe coding by me
+            Designed in Figma by me, brought to life with vibe coding
           </div>
 
           {/* 2–5. Mid block: starts at 50% footer height */}
