@@ -8,7 +8,7 @@ export default function Info() {
       <div className="info-section info-section-1">
         <div className="info-h1 h1">As a multidisciplinary designer, I believe in the powerful role of design as a communication tool.</div>
         <div className="info-tag tag">
-          <a href="mailto:alenkra0@gmail.com">alenkra0@gmail.com</a><br />
+          <a href="mailto:hi@alenana.land">hi@alenana.land</a><br />
           <a href="https://www.linkedin.com/in/alenakrachkovskaia/" target="_blank" rel="noopener noreferrer">linkedin</a><br />
           <a href="https://www.instagram.com/alenanaland/" target="_blank" rel="noopener noreferrer">instagram</a><br />
           <a href="https://www.behance.net/alenanaland" target="_blank" rel="noopener noreferrer">behance</a>
