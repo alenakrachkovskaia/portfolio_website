@@ -8,7 +8,7 @@ type Item =
   | { type: 'embed'; html: string }
 
 const items: Item[] = [
-  { type: 'image', src: `${base}gallery/YARDLY_Envelope.webp` },
+  { type: 'image', src: `${base}gallery/YARDLY_ENVELOPE.webp` },
   { type: 'image', src: `${base}gallery/gallery-01.webp` },
   { type: 'image', src: `${base}gallery/gallery-03.webp` },
   { type: 'image', src: `${base}gallery/gallery-15.webp` },
